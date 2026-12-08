@@ -1,6 +1,6 @@
 # Personal Digital CV — Dhimas Dwi Hartanto
 
-Website CV statis berbasis HTML5, CSS3, dan JavaScript vanilla. Tidak membutuhkan backend, database, framework, atau API berbayar.
+Website CV statis berbasis HTML5, CSS3, dan JavaScript. Tidak membutuhkan backend, database, framework, atau API berbayar.
 
 ## Struktur
 - `index.html` — konten dan struktur halaman.
@@ -10,14 +10,6 @@ Website CV statis berbasis HTML5, CSS3, dan JavaScript vanilla. Tidak membutuhka
 
 ## Menjalankan secara lokal
 Buka `index.html` di browser. Untuk pengalaman pengembangan yang lebih baik, gunakan ekstensi Live Server di VS Code.
-
-## Bagian yang perlu diperbarui
-Cari teks di dalam tanda kurung siku `[ ... ]`, terutama:
-- Nama sekolah, tahun masuk/kelulusan, dan status pendidikan.
-- Detail proyek dan tautan repository/demo.
-- Sertifikat, penyelenggara, tahun, dan tautan verifikasi.
-- Periksa kembali email, WhatsApp, LinkedIn, dan Instagram.
-- Perbarui daftar skill sesuai tingkat penguasaan terbaru.
 
 ## Deploy ke GitHub Pages
 1. Buat repository GitHub baru.
